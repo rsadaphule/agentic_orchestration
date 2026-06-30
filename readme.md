@@ -17,6 +17,6 @@ MCP_AUTH_TOKEN=demo-secret # demo 03
 
 # Activate the venv and register it as a kernel
 
-source /Users/sadaphul/Adobe/code/research_agent/venv/bin/activate
+source /Users/sadaphul/xx/code/research_agent/venv/bin/activate
 pip install ipykernel
 python -m ipykernel install --user --name=research_agent --display-name "Python (research_agent)"
