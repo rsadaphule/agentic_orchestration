@@ -1,0 +1,17 @@
+ipykernel
+httpx
+mcp[cli]
+openai-agents
+anthropic
+python-dotenv
+pandas
+matplotlib
+claude-agent-sdk
+arxiv
+ddgs
+langchain
+langchain-openai
+langchain-tavily
+langchain-community
+langchain-experimental
+langgraph
